@@ -14,7 +14,7 @@
 | U2 的 5 V 侧 | C1 22 µF 在 DCBUS 输入侧。参考 PCB 中 VCC5 到 GND 的电容只有 C2 100 nF，位于 U1 附近。 | 核对实装 AMS1117 厂牌和数据表的稳定条件，并检查实际板上有无额外输出电容。原厂参考给出 22 µF 固体钽电容覆盖全工作条件。该设计的适用性仍需复核。[AMS1117 厂商资料存档](https://device.report/m/835746f5114afb186163b29daafd4b31d8837b83d73b6549968f6d1d87ea10b6) |
 | U4 的 3.3 V 侧 | C10 100 nF 接 VCC3.3–GND，在 U4 输出侧。C8 100 nF 与 C9 1 µF 在同一 3.3 V 网的 U3 旁，C3～C7 也为该网去耦。C11 接 RESET–GND。 | 按实装电容类型、有效容量、位置和负载核对稳定条件。MaxLinear 说明输出稳定所需电容取决于负载与电容特性，给出 2.2 µF 铝电解和 1 µF 钽电容的应用示例。[SPX3819 数据表](https://www.maxlinear.com/ds/spx3819.pdf#page=7) |
 | U5 的 V3P3 与 VM | V3P3 为 U5 的内部稳压输出，原图第 15 脚标未接，PCB 焊盘无网。VM 的 4、11 脚同接 DCBUS，C15～C18 是各 22 µF 的母线电容。C14 跨 VCP–VM，C19 跨 CPH–CPL。参考设计未找到 TI 典型应用在两 VM 脚各配置的 100 nF 对地高频旁路。 | 先查实板有没有新增 V3P3 的 0.47 µF、至少 6.3 V 陶瓷对地电容和 VM 高频旁路。确认实物版型和焊点后，由本人决定是否返工。[DRV8313 引脚表与典型应用](https://www.ti.com/lit/ds/symlink/drv8313.pdf#page=4) |
-| U5 PowerPAD | 底部第 29 焊盘在参考 PCB 的 GND 网。 | 核对真实接地与工艺记录。外围接地脚的通断可确认相应地网，底部焊合仍需合适的验收证据。[DRV8313 热焊盘要求](https://www.ti.com/lit/ds/symlink/drv8313.pdf#page=4) |
+| U5 PowerPAD | 底部第 29 焊盘在参考 PCB 的 GND 网。12 月 13 日本人确认用热风枪焊过该焊盘及外围引脚。 | 断电核对外围焊点和接地网。外围接地脚的通断可确认相应地网，底部焊合质量另待验收。[DRV8313 热焊盘要求](https://www.ti.com/lit/ds/symlink/drv8313.pdf#page=4) |
 | U5 使能与状态 | EN1～EN3 固定接 VCC3.3。nRESET、nSLEEP 和开漏 nFAULT 分别由 R12、R13、R11 上拉至 VCC3.3。 | 首次通电时按硬件使能接法检查，保持三相与电机断开。 |
 
 参考版接口对应关系为 JP2.1／.2／.3／.4 对应 DCBUS、GND、CAN_H、CAN_L，JP1.1／.2／.3／.4 对应 GND、SWCLK、SWDIO、VCC3.3，J1.1～.3 对应 OUT1～OUT3，J2.1／.2／.3 对应 UART3 TX、UART3 RX、GND。JP1.4 接板上电源网，下载器的对应引脚用途和供电方式需单独核对。U3 的 I²C 由背面 R4、R5 分别上拉到 VCC3.3。
