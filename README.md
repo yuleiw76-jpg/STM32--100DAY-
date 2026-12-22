@@ -3,6 +3,7 @@ A 100-day STM32 embedded learning log.And I will be the master of the code!!!
 
 ## STM32 学习进度
 
+- [Day97｜第一章复学 · OLED 显示与 SDA 引脚调整](Day97_OLED_Display_Review_2026-12-22/README.md)　12 月 22 日复学 OLED 显示与字符串指针，SDA 改到 PA5 并通过 Keil 编译，附工程。
 - [Day96｜第一章复学 · 定时器中断与 STM32 标准库](Day96_Timer_Interrupt_and_Standard_Library_2026-12-18_to_2026-12-19/README.md)　12 月 18、19 日完成 TIM3 中断、标准库复学及按键启停闪烁上板，附 Keil 工程。
 - [Day95｜第一章复学 · 按键与三项实板练习](Day95_GPIO_Key_Experiments_2026-12-15_to_2026-12-17/README.md)　12 月 15、17 日完成按键输入、消抖及三项上板练习，附 Keil 工程。
 - [Day94｜第一章复学 · 跑马灯与 GPIO](Day94_GPIO_LED_Review_2026-12-14/README.md)　12 月 14 日复习 PC13、GPIO 初始化和结构体，并完成一次上板亮灭练习。
