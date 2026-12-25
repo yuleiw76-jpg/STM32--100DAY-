@@ -1,0 +1,347 @@
+[
+  {
+    "Path": "Code/DAC_Original/CORE/core_cm3.c",
+    "SHA256": "e93a7e36349e7810f328276a3fed56701e10536779f7527a8ccd140618a556b0",
+    "Bytes": 17273
+  },
+  {
+    "Path": "Code/DAC_Original/CORE/core_cm3.h",
+    "SHA256": "de4668aa9d314d05769dfb29f028e205b50577c6b2150fc6bccb34bd34179bbb",
+    "Bytes": 85714
+  },
+  {
+    "Path": "Code/DAC_Original/CORE/startup_stm32f10x_hd.s",
+    "SHA256": "1ad6e0a965254d4cd1a6cc289011214c8d3f1468d77e9ad1f235d80792cda2fc",
+    "Bytes": 15503
+  },
+  {
+    "Path": "Code/DAC_Original/CORE/startup_stm32f10x_md.s",
+    "SHA256": "8bff69adff662663c0fcbee4cfbeb3ed9ff2b7501527f24815789f2736420d23",
+    "Bytes": 12765
+  },
+  {
+    "Path": "Code/DAC_Original/HARDWARE/DAC/dac.c",
+    "SHA256": "38f8fc0f503e4b21b896450e3d9a68f83e7338037a3fe986d070db29ec6270d4",
+    "Bytes": 1229
+  },
+  {
+    "Path": "Code/DAC_Original/HARDWARE/DAC/dac.h",
+    "SHA256": "18c04d5e23c093828496dab6c0ec1159ace7afddf65f0c91f3763fa0feae88f5",
+    "Bytes": 135
+  },
+  {
+    "Path": "Code/DAC_Original/HARDWARE/LED/led.c",
+    "SHA256": "a96e8ebc8562b95ecec1c6b3da180c31d571e2adc67c8cb94497217af17307ec",
+    "Bytes": 890
+  },
+  {
+    "Path": "Code/DAC_Original/HARDWARE/LED/led.h",
+    "SHA256": "44b47fdd9a37685dc09f66399caee8afc7958b1829aa02bc3275036953232720",
+    "Bytes": 160
+  },
+  {
+    "Path": "Code/DAC_Original/README.TXT",
+    "SHA256": "f6b0aafcc574b3d3bf09774ef6c02583584a1b5110f39ceeb142992de6af59ef",
+    "Bytes": 522
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/misc.h",
+    "SHA256": "40c918f726035dfa67a7bfadefac8e922196d7918f915a7f2db1e652625c7e41",
+    "Bytes": 8982
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_adc.h",
+    "SHA256": "005a122259e9657bd6b3171dd0e478c143c2a70f8e364b505b84f3fd0a8b1b9f",
+    "Bytes": 21690
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_bkp.h",
+    "SHA256": "bd3ae6fe6a6e617216d60a11a7437be97dca2ea02f3ad78afe889850473fdb16",
+    "Bytes": 7555
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_can.h",
+    "SHA256": "df4e1602f2b208b335fa22890908ff518de18c6e27ffb94b92cd498e8212b248",
+    "Bytes": 27559
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_cec.h",
+    "SHA256": "620485eb06b33c96a5a8de3fb1116db876162a44da15441883f0cc675e890059",
+    "Bytes": 6573
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_crc.h",
+    "SHA256": "98e5537eb5e8837de2170472b774d9f9559f14b60dfcb09d9f839611bc18cb66",
+    "Bytes": 2162
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_dac.h",
+    "SHA256": "446107ab9e933ccc284be0cd8f0c32edc3e96ba6f990dea8bd1f1cf080d35ef6",
+    "Bytes": 15233
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_dbgmcu.h",
+    "SHA256": "998751256df8a0423dc73be45e489fc04cb2b124a6f04a6ad65e4d53e59f45ba",
+    "Bytes": 3818
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_dma.h",
+    "SHA256": "2ba038050d07735a42645f2508e62078c217dc750878097f7f113660e0d58ffb",
+    "Bytes": 20754
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_exti.h",
+    "SHA256": "661b039483459137a58bfdea7522528b9b6e923d61966d4c7c8a5035bd375f5f",
+    "Bytes": 6824
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_flash.h",
+    "SHA256": "952ca72ee4d01e49d392d55af2b146bd9f15763230660334e78ac2cad8cb8982",
+    "Bytes": 25445
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_fsmc.h",
+    "SHA256": "b2e640d05f6dd11e1fe70bfa0db8aa53cb0a918eef412d6a35630b1357dc5ff6",
+    "Bytes": 27016
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_gpio.h",
+    "SHA256": "ef945fe7b2e4a8f3bf8fa22d44274085444dec80424f91606a1467ea4e69626f",
+    "Bytes": 20175
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_i2c.h",
+    "SHA256": "08b14d416090815765a02e6fecf78cbdd3de4ad330d3bc04b2133f8f4f3f2daa",
+    "Bytes": 30029
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_iwdg.h",
+    "SHA256": "4a0e65ceebeb69dee10923ab5478938ec7af1357849fbf862d45d19dbb01091a",
+    "Bytes": 3828
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_pwr.h",
+    "SHA256": "b7b31d2bfb3d56e763d70e9db4eecfc996664619916ac4bee9d9928430ffac79",
+    "Bytes": 4383
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_rcc.h",
+    "SHA256": "894e140a70b0cdc94e4e96c5011def9dca5a103752783c3bb7cab538fc426f9e",
+    "Bytes": 30452
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_rtc.h",
+    "SHA256": "4a0ef73054c3f7f7ad325c6ef0268edb3c5e8987978bdac8a695dc548e13b94c",
+    "Bytes": 3857
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_sdio.h",
+    "SHA256": "35f5d75421ab3c76d1d76e2c26d0910864161966cc16b74f8327c173ae123deb",
+    "Bytes": 21863
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_spi.h",
+    "SHA256": "e5dce165ef95fd872a8802cc4f9205b389e4ecdd28a0d74f8aa6c9c3d1ea4225",
+    "Bytes": 17725
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_tim.h",
+    "SHA256": "dddf89f9b7134a2f15ed9cc2521589ee9a2e18c0553a6017c71b5d5b394524e5",
+    "Bytes": 52427
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_usart.h",
+    "SHA256": "9d4c2067e54defd64b000076e6561726d758c872d354bed6eea66a6767c08bce",
+    "Bytes": 16548
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/inc/stm32f10x_wwdg.h",
+    "SHA256": "eb1a01bbaa33babc416d8ecdb40b5a97a21522eb5c7952ba1bec09924580790e",
+    "Bytes": 2966
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/misc.c",
+    "SHA256": "152c632e56151b2564121c56ff359d0f041621f0da6ed101d7fd376a139a5c75",
+    "Bytes": 7046
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_adc.c",
+    "SHA256": "d269b826f617c7b1426155cdfc8a220d05aee74580b80b92f86bf33ea9d8be98",
+    "Bytes": 47201
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_bkp.c",
+    "SHA256": "f78d5077029cfec54da52ea4f9d8796dabdf1da5dc6cc29e3395e0f6923645a0",
+    "Bytes": 8463
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_can.c",
+    "SHA256": "bf9d3bec0785b8f28d9eb046bc67181071586e10014d4f595ba0e582257f31ad",
+    "Bytes": 45103
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_cec.c",
+    "SHA256": "5cf689d7a2ecc3244b18099ae254dc6b0bff023406c898a82dbbd42a29b86e7c",
+    "Bytes": 11656
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_crc.c",
+    "SHA256": "962aa1381467118ee7e9bea68ad01b3ca3f9fbbd749242211e2d340bf896d0d4",
+    "Bytes": 3347
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_dac.c",
+    "SHA256": "789a92c1dbb0dc74688fff8e415a93da816956a7a44882488d25af7ac055cbc7",
+    "Bytes": 19087
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_dbgmcu.c",
+    "SHA256": "9bfb6f964cd3b06a04c67772e52f31814e5a3d39a951a27bf9f2ef352237e23d",
+    "Bytes": 5149
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_dma.c",
+    "SHA256": "b0ac759af150deaa84d8a337a8873a2fbc03e36b1db6623175ab2443efa45d6f",
+    "Bytes": 29607
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_exti.c",
+    "SHA256": "5783d10d46275d8baee9f2861cf434b5c12a4bc8f42ed4af9e503c1818941ebe",
+    "Bytes": 6959
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_flash.c",
+    "SHA256": "a04fcf26499252a6b02de1cefd33c26b8802d5ff1f9bef920bbddeefdd602f43",
+    "Bytes": 62551
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_fsmc.c",
+    "SHA256": "1b623840bba04095a150fcf051fd2a3df4838799b96ae2e36f28675e92c23e44",
+    "Bytes": 35484
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_gpio.c",
+    "SHA256": "8255650b583b2bab2c320e0974309a6ccf26f661e7ad1b54282c0f0e2b9a1acf",
+    "Bytes": 23221
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_i2c.c",
+    "SHA256": "5014d8cf824a3f3d4fca09241352e82177752ebf2a5a97a6de2fb8968e6d44c9",
+    "Bytes": 45781
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_iwdg.c",
+    "SHA256": "bdae6086ce189dac8d464d10bb2ab58a957bbd8f89834e1cc7716faf3e34c9ce",
+    "Bytes": 4916
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_pwr.c",
+    "SHA256": "3f8c77033caad162a69fe9780d7be2ab973f02be0e736e37c2e633f4a4e2bd28",
+    "Bytes": 8759
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_rcc.c",
+    "SHA256": "f23bbc9b83e44e69f5dc34f072867f0087a3eb0452034ab09c363088d2354cd9",
+    "Bytes": 51271
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_rtc.c",
+    "SHA256": "59bc07137d60efbbf69703b88e72bb2153c2e97beee16a1d262a7050686fb00b",
+    "Bytes": 8598
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_sdio.c",
+    "SHA256": "d042b43fbfd5431719a7310ebe2d38c861a663d07e0c0735e466785e07fc1d97",
+    "Bytes": 28933
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_spi.c",
+    "SHA256": "0214f213058353f2fd9d3a4036ccabbea0b73b60aae0652acf36df539adbb9c6",
+    "Bytes": 30224
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_tim.c",
+    "SHA256": "bd12bf18b03b8585ac2ba6bd0e80ec39d8fd0c89307eb54f5a7be38a46894d03",
+    "Bytes": 109159
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_usart.c",
+    "SHA256": "6d7af47017b01eb260fb7699f5c483e0a8576b4c780069a99975b7c6443030dd",
+    "Bytes": 38308
+  },
+  {
+    "Path": "Code/DAC_Original/STM32F10x_FWLib/src/stm32f10x_wwdg.c",
+    "SHA256": "1d51fbbe3da7731b2303408f00693b51dbf62226590b1264cbbf35be01aa90ea",
+    "Bytes": 5735
+  },
+  {
+    "Path": "Code/DAC_Original/SYSTEM/delay/delay.c",
+    "SHA256": "88cf0a177cf9474b0034699b251f8891bf69fe82500e978a921f2514f8e50e3c",
+    "Bytes": 7928
+  },
+  {
+    "Path": "Code/DAC_Original/SYSTEM/delay/delay.h",
+    "SHA256": "d03c6d16828e2b705b828ec6b7dca82f8ec8ac8fa76da8b23a7193b19bdc44ee",
+    "Bytes": 1991
+  },
+  {
+    "Path": "Code/DAC_Original/SYSTEM/sys/sys.c",
+    "SHA256": "84d7b02b8088bc5b2ec8c4a72bc443c9fbd89401f2fcf1291c43d53e7b8b64cf",
+    "Bytes": 872
+  },
+  {
+    "Path": "Code/DAC_Original/SYSTEM/sys/sys.h",
+    "SHA256": "d139e5d975d7cdeb8b9b452775f915992b0ac8fdb1e24d4255ff71067ef919a0",
+    "Bytes": 2804
+  },
+  {
+    "Path": "Code/DAC_Original/SYSTEM/usart/usart.c",
+    "SHA256": "0d2044f35ce3a912175b2e11f6552c9326df9c341c10d5a28606ea6d45c036ed",
+    "Bytes": 4779
+  },
+  {
+    "Path": "Code/DAC_Original/SYSTEM/usart/usart.h",
+    "SHA256": "7b0d7b1c8afc4778832014b803787acbcc989c23db5e95e9402780f94b731c45",
+    "Bytes": 1280
+  },
+  {
+    "Path": "Code/DAC_Original/USER/LED.uvprojx",
+    "SHA256": "43e96db3f1ac1f103bc82346a1ef346c7cdc49a8aed6582904ccb2c4c002d87c",
+    "Bytes": 17481
+  },
+  {
+    "Path": "Code/DAC_Original/USER/main.c",
+    "SHA256": "527db1c244b23dea8687457263d7e46cd5515b15711caf1e4324b652511c37c9",
+    "Bytes": 230
+  },
+  {
+    "Path": "Code/DAC_Original/USER/stm32f10x_conf.h",
+    "SHA256": "e83ea5cfcd98e1f1ce641b2e761187236c5288458ff7f66d459e0a8da36470ae",
+    "Bytes": 3236
+  },
+  {
+    "Path": "Code/DAC_Original/USER/stm32f10x_it.c",
+    "SHA256": "6bb38b9783b63f5ddb8b70a34a91b31204bad1f818175972af8d5c445fdebd21",
+    "Bytes": 1204
+  },
+  {
+    "Path": "Code/DAC_Original/USER/stm32f10x_it.h",
+    "SHA256": "408e9a069ddad35c032487113ce9c6ca7ece59b3a31e7dbfa4ad3a634ffbc819",
+    "Bytes": 1983
+  },
+  {
+    "Path": "Code/DAC_Original/USER/stm32f10x.h",
+    "SHA256": "4ee722d262c1e7d7505d7dc7eeb8ccaaf67158b51ee4bc177397cd64e74e1b3a",
+    "Bytes": 633941
+  },
+  {
+    "Path": "Code/DAC_Original/USER/system_stm32f10x.c",
+    "SHA256": "0adc10285854d9cb23ba680694653c7e995660191e394cbf51a605dd01b94bb4",
+    "Bytes": 36577
+  },
+  {
+    "Path": "Code/DAC_Original/USER/system_stm32f10x.h",
+    "SHA256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d",
+    "Bytes": 2085
+  }
+]

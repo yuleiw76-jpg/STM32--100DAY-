@@ -1,0 +1,15 @@
+# Keil 本机选项与编译输出
+*.uvoptx
+*.uvguix.*
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.elf
+*.map
+*.lnp
+*.htm
+JLinkLog.txt
+JLinkSettings.ini
+Code/UART_FullDuplex/MDK-ARM/UART_FullDuplex/

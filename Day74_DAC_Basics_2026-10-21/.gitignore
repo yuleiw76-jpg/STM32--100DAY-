@@ -1,0 +1,18 @@
+# Build products and local IDE/debug state
+**/OBJ/
+**/Objects/
+**/Listings/
+*.uvoptx
+*.uvguix.*
+*.map
+*.lst
+*.axf
+*.hex
+*.o
+*.d
+*.crf
+*.lnp
+*.dep
+*.build_log.htm
+JLinkSettings.ini
+**/DebugConfig/

@@ -1,0 +1,22 @@
+[
+  {
+    "OriginalName": "屏幕截图 2026-10-25 210201.png",
+    "Path": "01_ram_cleared_210201.png",
+    "SHA256": "68D8D65CD265B2EFE411488247E0C245802CDF4E3EED405E77754D0F35C6909A"
+  },
+  {
+    "OriginalName": "屏幕截图 2026-10-25 210213.png",
+    "Path": "02_flash_readback_210213.png",
+    "SHA256": "19A11E054EA8D88706FC6B13E6573972ECE6902541536D0FA0E14912E651FE6B"
+  },
+  {
+    "OriginalName": "屏幕截图 2026-10-25 210933.png",
+    "Path": "03_read_without_save_210933.png",
+    "SHA256": "66498C078EC2F41CFED5930D432FB2D6F913D621795FD2C8D479FD4DBC2546D3"
+  },
+  {
+    "OriginalName": "屏幕截图 2026-10-25 211212.png",
+    "Path": "04_after_power_cycle_211212.png",
+    "SHA256": "6478ECCBE63340327CC22F987C04006A0F2B608AF9E3BF0E85696B259849AD34"
+  }
+]
