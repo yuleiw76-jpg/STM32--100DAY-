@@ -3,6 +3,7 @@ A 100-day STM32 embedded learning log.And I will be the master of the code!!!
 
 ## STM32 学习进度
 
+- [Day99｜第一章复学 · 超声波测距与 TIM4 计时](Day99_Ultrasonic_Ranging_and_TIM4_Review_2026-12-26/README.md)　12 月 26 日追踪 ECHO 脉宽、计满次数与 OLED 显示，附 Keil 原工程和 Day100 验收草案。
 - [Day98｜第一章复学 · 红外寻迹与丢线处理](Day98_Infrared_Tracking_Review_2026-12-25/README.md)　12 月 25 日从五路输入追到舵机 PWM，推演丢线时偏差保留的原因，附配套 Keil 工程。
 - [Day97｜第一章复学 · OLED 显示与 SDA 引脚调整](Day97_OLED_Display_Review_2026-12-22/README.md)　12 月 22 日复学 OLED 显示与字符串指针，SDA 改到 PA5 并通过 Keil 编译，附工程。
 - [Day96｜第一章复学 · 定时器中断与 STM32 标准库](Day96_Timer_Interrupt_and_Standard_Library_2026-12-18_to_2026-12-19/README.md)　12 月 18、19 日完成 TIM3 中断、标准库复学及按键启停闪烁上板，附 Keil 工程。
